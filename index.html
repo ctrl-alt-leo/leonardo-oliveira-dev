@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Landing page freelance</title>
+<title>Leonardo Oliveira | Apps, sites e sistemas sob medida</title>
+<meta name="description" content="Desenvolvimento de apps, sites, lojas virtuais e sistemas SaaS sob medida, com preço de entrada e parcelamento em até 10x. Peça seu orçamento pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111111'/%3E%3Crect x='3' y='3' width='58' height='58' rx='15' fill='%23ffffff'/%3E%3Cpath d='M22 21 11 32l11 11M42 21l11 11-11 11M36 17l-8 30' fill='none' stroke='%23111111' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta name="claude:search" content="Landing page em português do desenvolvedor freelancer Leonardo Oliveira, que cria apps, sites e sistemas SaaS sob encomenda. Mostra mockups animados de apps de delivery, agenda, loja virtual e painel de gestão, tabela de preços de entrada com parcelamento, etapas do projeto e formulário de orçamento que abre o WhatsApp com a mensagem pronta. Visual monocromático em preto, cinza e branco, com tom empresarial, motion graphics e telas de celular flutuando.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,7 +144,7 @@ nav .links a:hover{opacity:1}
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media(max-width:960px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.gal{grid-template-columns:minmax(0,1fr)}}
-.tile{border-radius:22px;padding:24px 20px 0;overflow:hidden;position:relative;background:var(--t);color:#ffffff;display:flex;flex-direction:column;min-height:480px;transition:transform .35s}
+.tile{border-radius:22px;padding:24px 20px 0;overflow:hidden;position:relative;background:linear-gradient(160deg,#2b2b2b,#161616);border:1px solid #ffffff14;color:#ffffff;display:flex;flex-direction:column;min-height:480px;transition:transform .35s}
 .tile:hover{transform:translateY(-6px)}
 .tile h3{font-size:22px;font-weight:700}
 .tile p{margin:6px 0 16px;font-size:15px;opacity:.9}
@@ -473,16 +475,16 @@ $('heroPhone').innerHTML=screens.food();
 $('heroPhone').style.setProperty('--c','#ff5a36');
 
 const gal=[
-  ['App de delivery','Cardápio, sacola, Pix e acompanhamento do pedido.','food','#ff5a36','linear-gradient(160deg,#2e2e2e,#141414)','App'],
-  ['Agendamento online','Para salões, barbearias, clínicas e estúdios.','agenda','#c2185b','linear-gradient(160deg,#4a4a4a,#262626)','App'],
-  ['Loja virtual','Catálogo, carrinho e pagamento online integrado.','shop','#185a9d','linear-gradient(160deg,#1c1c1c,#000000)','App e site'],
-  ['Sistema de gestão (SaaS)','Clientes, financeiro, assinaturas e relatórios.','saas','#1240e0','linear-gradient(160deg,#3a3a3a,#1a1a1a)','Sistema web'],
-  ['Site institucional','Apresente sua empresa e receba contatos todo dia.','site','#2e7d32','linear-gradient(160deg,#555555,#2c2c2c)','Site'],
-  ['App de treinos','Planos, progresso e acompanhamento de alunos.','fit','#0072ff','linear-gradient(160deg,#262626,#0a0a0a)','App']
+  ['App de delivery','Cardápio, sacola, Pix e acompanhamento do pedido.','food','#ff5a36','App'],
+  ['Agendamento online','Para salões, barbearias, clínicas e estúdios.','agenda','#c2185b','App'],
+  ['Loja virtual','Catálogo, carrinho e pagamento online integrado.','shop','#185a9d','App e site'],
+  ['Sistema de gestão (SaaS)','Clientes, financeiro, assinaturas e relatórios.','saas','#1240e0','Sistema web'],
+  ['Site institucional','Apresente sua empresa e receba contatos todo dia.','site','#2e7d32','Site'],
+  ['App de treinos','Planos, progresso e acompanhamento de alunos.','fit','#0072ff','App']
 ];
 $('gal').innerHTML=gal.map(g=>{
   const wide=g[2]==='site'||g[2]==='saas';
-  return `<article class="tile" style="--t:${g[4]}"><span class="tag">${g[5]}</span><h3>${g[0]}</h3><p>${g[1]}</p>
+  return `<article class="tile"><span class="tag">${g[4]}</span><h3>${g[0]}</h3><p>${g[1]}</p>
   <div class="dev${wide?' wide':''}"><div class="scr" style="--c:${g[3]}">${screens[g[2]]()}</div></div></article>`}).join('');
 
 // faixa animada
